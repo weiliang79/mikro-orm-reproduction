@@ -11,9 +11,9 @@
   "author": "Martin Adamek",
   "license": "MIT",
   "dependencies": {
-    "@mikro-orm/core": "next",
-    "@mikro-orm/decorators": "next",
-    "@mikro-orm/sqlite": "next",
+    "@mikro-orm/core": "^7.0.16",
+    "@mikro-orm/decorators": "^7.0.16",
+    "@mikro-orm/sqlite": "^7.0.16",
     "reflect-metadata": "^0.2.2"
   },
   "devDependencies": {
